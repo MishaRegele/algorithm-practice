@@ -1,1 +1,1 @@
-# Algorithm Practice
+Главная страница: практика по алгоритмам на Python (ветка main)
