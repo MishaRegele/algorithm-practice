@@ -1,1 +1,2 @@
-Главная страница: практика по алгоритмам на Python (ветка main)
+# Algorithm Practice
+Практика по алгоритмам сортировки на Python (Bubble Sort и Quick Sort).
